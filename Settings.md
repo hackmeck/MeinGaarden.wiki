@@ -1,0 +1,1 @@
+Ab der Version 1.1.0 gibt es Settings. Hier erhält man die Möglichkeit, die AppBenachrichtigungen zu aktivieren/deaktivieren.
